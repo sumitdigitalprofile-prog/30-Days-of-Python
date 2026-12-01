@@ -2,7 +2,7 @@
 
 Learning in public through hands-on coding, practical exercises, real-world projects, and consistent progress.
 
-December 2–31, 2026 |.
+December 2–31, 2026.
 
 ## Roadmap
 - Days 1–10: Diagnostic-led Python fundamentals
