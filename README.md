@@ -11,6 +11,8 @@ December 2–31, 2026.
 - Days 27–30: Testing, documentation and interview preparation
 
 ## Progress
-0/30 days completed.
+1/30 days completed.
+
+- [Day 01 — Python Objects and Copying](01-Python-Fundamentals/Day-01/README.md)
 
 Learn → practice → explain → document → share.
