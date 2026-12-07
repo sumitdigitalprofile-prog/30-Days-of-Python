@@ -11,7 +11,7 @@ December 2–31, 2026.
 - Days 27–30: Testing, documentation and interview preparation
 
 ## Progress
-5/30 days completed.
+6/30 days completed.
 
 - [Day 01 — Python Objects and Copying](01-Python-Fundamentals/Day-01/README.md)
 - [Day 02 — Functions and Arguments](01-Python-Fundamentals/Day-02/README.md)
@@ -19,5 +19,7 @@ December 2–31, 2026.
 - [Day 03 — Lambda, Map, Filter and List Comprehension](01-Python-Fundamentals/Day-03/README.md)
 - [Day 04 — Exception Handling](01-Python-Fundamentals/Day-04/README.md)
 - [Day 05 — File Handling](01-Python-Fundamentals/Day-05/README.md)
+
+- [Day 06 — Object-Oriented Programming](01-Python-Fundamentals/Day-06/README.md)
 
 Learn → practice → explain → document → share.
