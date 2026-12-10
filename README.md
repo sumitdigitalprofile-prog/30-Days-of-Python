@@ -11,7 +11,7 @@ December 2–31, 2026.
 - Days 27–30: Testing, documentation and interview preparation
 
 ## Progress
-8/30 days completed.
+9/30 days completed.
 
 - [Day 01 — Python Objects and Copying](01-Python-Fundamentals/Day-01/README.md)
 - [Day 02 — Functions and Arguments](01-Python-Fundamentals/Day-02/README.md)
@@ -25,5 +25,7 @@ December 2–31, 2026.
 - [Day 07 — Advanced OOP](01-Python-Fundamentals/Day-07/README.md)
 
 - [Day 08 — Modules & Packages](01-Python-Fundamentals/Day-08/README.md)
+
+- [Day 09 — Iterators & Generators](01-Python-Fundamentals/Day-09/README.md)
 
 Learn → practice → explain → document → share.
