@@ -1,0 +1,3 @@
+# Day 23 — Risk classification
+Copy alerts.py and detector.py into the existing LogSentinel project with populated SQLite database. Run python alerts.py and python -c "from detector import detect_suspicious_activity; detect_suspicious_activity()".
+Experimental thresholds: below 3 LOW, 3–4 MEDIUM, 5–9 HIGH, 10+ CRITICAL. Learner correctly predicted MEDIUM for 4 and CRITICAL for 12 and reported 7 failed attempts / HIGH from local detector execution. Not independently tested. Counts historical records, including possible duplicates; no time window. Zero is classified LOW by the helper but not emitted by the detector. Thresholds are illustrative, not industry standards or proof of attacks.
