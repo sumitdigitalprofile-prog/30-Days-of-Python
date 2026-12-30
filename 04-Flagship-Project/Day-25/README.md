@@ -1,0 +1,3 @@
+# Day 25 — CSV report generation
+Copy reports.py and dashboard.py into the existing LogSentinel root alongside alerts.py and populated SQLite database. Install streamlit and pandas, then run python -m streamlit run dashboard.py.
+Exports security_logs.csv and threat_report.csv as UTF-8 bytes without extra pandas row index. Learner answered index=False correctly and confirmed practical completion. No independent runtime or file inspection performed. Historical counts may contain duplicates; risk levels are experimental. CSV values from untrusted sources should be sanitized against spreadsheet formula injection before production use.
